@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+.env
+.env.*
+!.env.example
+.next/
+agent.cjs
+migration-validator.cjs
+.excelsior-*
+.opencode/
+verification_error.log
